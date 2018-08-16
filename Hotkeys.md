@@ -14,7 +14,7 @@
 **Ctrl-G** - Allows going to a the closest line or time. Allows for offsets (+/-) to make the distance relative to your selected line, such as +10 (add ten lines), -1:10:05 (before 1h 10mins 5 secs), +7m (add 7 minutes), etc.
 
 ## Clipboard
-**Ctrl-C** - Copy selection to the clipboard
+**Ctrl-C** - Copy selection to the clipboard  
 **Ctrl-Shift-C** - Copy entire line(s) to the clipboard
 
 ## Font
@@ -33,7 +33,7 @@
 ## Miscellaneous
 **Ctrl-N** - New Log Wizard window  
 **Ctrl-O** - Open Log  
-**Ctrl-Shift-O** - Open current log in Windows Explorer
+**Ctrl-Shift-O** - Open current log in Windows Explorer  
 **Ctrl-P** - Open the Preferences Window  
 **Ctrl-H** - Toggle History dropdown (show/hide the history of all loaded logs)  
 **Ctrl-E** - Export Log + Notes (to .LogWizard file)  
