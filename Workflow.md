@@ -4,9 +4,10 @@
 LogWizard supports a number of types of logs:  
 * Log files
   - Files with a single log message per file
+  - Part-per-line log files
   - CSV files (comma-separated values files)
   - XML files
-  - Part-per-line log files
+  - JSON files
 * Windows Event Logs
   - Local and remote
 * Debug Viewer
