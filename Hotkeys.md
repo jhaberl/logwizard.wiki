@@ -50,7 +50,7 @@ Splitter position (between Current View and Full Log)
 All Toggles
 By default, you're in the "Default" position (you can also call it, position zero). Anything you do is automatically saved.
 
-At any time, you can switch to another to another position (1 to 9). To switch to another position, press Ctrl-1 to Ctrl-9. To switch back to the default position (position zero), just press the hotkey again.
+At any time, you can switch to another to another position (1 to 9). To switch to another position, press **Ctrl-1** to **Ctrl-9**. To switch back to the default position (position zero), just press the hotkey again.
 
 When going to position 1-9:
 
