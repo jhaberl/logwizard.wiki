@@ -8,7 +8,8 @@
 ## Searching
 **Ctrl-F** - Start searching for a text within the current view (tab). Note: once you search for a text, by default, we mark all the lines that contain that text  
 **Escape** - Ends the search. All lines that were marked as "containing text", are now unmarked.  
-**F3**, **Shift-F3** - These are context dependent: If there is a Search running (you end a search by pressing Escape), it  will continue to search for that text within the current view (tab), by going Next/Prev. If there is no Search running, they will navigate through the selected Filter (in the filter pane), showing exactly the lines that match that specific filter.
+**F3**, **Shift-F3** - These are context dependent: If there is a Search running (you end a search by pressing Escape), it  will continue to search for that text within the current view (tab), by going Next/Prev. If there is no Search running, they will navigate through the selected Filter (in the filter pane), showing exactly the lines that match that specific filter.  
+**Search as you go** - Just type something and it will be highlighted in the view!
 
 ## Go to Line/Time
 **Ctrl-G** - Allows going to a the closest line or time. Allows for offsets (+/-) to make the distance relative to your selected line, such as +10 (add ten lines), -1:10:05 (before 1h 10mins 5 secs), +7m (add 7 minutes), etc.
