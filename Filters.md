@@ -1,5 +1,5 @@
 # General Filters
-![Filter Pane](https://github.com/habjoc/logwizard/master/images/general_1.png)
+![Filter Pane](https://github.com/habjoc/logwizard/raw/master/src/images/general_1.png)
 
 General filters are added, deleted or modified over the Filter Pane (`Alt-F`). On the lower half of the pane are Comboboxes and Textboxes to help you get started with your first filter.
 
@@ -54,5 +54,6 @@ A filter may contain one line beginning with `##` which will be used as the titl
 ---
 
 # Quick Filters/Snoops
+![Quick Filters](https://github.com/habjoc/logwizard/raw/master/src/images/quick_filter.png)
 
-TODO
+To use quick filters select a line in the view. You will notice a little down arrow appearing on some columns (like Level). When you click on the arrow, the quick filter context opens and you can select common values to quickly filter those.
